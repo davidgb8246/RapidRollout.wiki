@@ -5,7 +5,7 @@
 ## 📘 What You'll Find in This Wiki
 This wiki is your complete guide to getting started and making the most of RapidRollout. Topics include:
 
-* ✅ [**Public and private project setup**]()<br>
+* ✅ [**Public and private project setup**](https://github.com/davidgb8246/RapidRollout/wiki/Public-and-private-project-setup)<br>
   Learn how to configure deployments for both open-source and restricted/private projects, including generating required access credentials.
 
 * 🔐 [**Managing sensitive files**]()<br>
