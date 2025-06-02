@@ -21,3 +21,11 @@ This wiki is your complete guide to getting started and making the most of Rapid
   Solve common problems and follow deployment best practices to improve reliability.
 
 Let’s roll out faster together.
+
+---
+
+## 🌟 Future Improvements
+
+- Improve the logging system.
+- Add pagination and search functionality to the project and user listings.
+- Implement cleanup scripts to ensure thorough and reliable deletion of projects from the system.
