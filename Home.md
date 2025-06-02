@@ -5,19 +5,19 @@
 ## 📘 What You'll Find in This Wiki
 This wiki is your complete guide to getting started and making the most of RapidRollout. Topics include:
 
-* 👥 [**User and Project Management**](../User-and-Project-Management)<br>
+* 👥 [**User and Project Management**](./User-and-Project-Management)<br>
   Understand how users, permissions, and projects are managed within RapidRollout, including what happens when accounts change or are removed.
 
-* ✅ [**Public and private project setup**](../Public-and-private-project-setup)<br>
+* ✅ [**Public and private project setup**](./Public-and-private-project-setup)<br>
   Learn how to configure deployments for both open-source and restricted/private projects, including generating required access credentials.
 
-* 🔐 [**Managing sensitive files**](../Managing-sensitive-files)<br>
+* 🔐 [**Managing sensitive files**](./Managing-sensitive-files)<br>
   Best practices for securely handling `.env` files and other private assets during automated deployments.
 
-* 🚀 [**Deployment workflows**](../Deployment-workflows)<br>
+* 🚀 [**Deployment workflows**](./Deployment-workflows)<br>
   Step-by-step guides for running and maintaining deployments with ease.
 
-* 🛠️ [**Troubleshooting and best practices**](../Troubleshooting-and-best-practices)<br>
+* 🛠️ [**Troubleshooting and best practices**](./Troubleshooting-and-best-practices)<br>
   Solve common problems and follow deployment best practices to improve reliability.
 
 Let’s roll out faster together.
