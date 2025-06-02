@@ -20,12 +20,10 @@ This wiki is your complete guide to getting started and making the most of Rapid
 * 🛠️ [**Troubleshooting and best practices**](./Troubleshooting-and-best-practices)<br>
   Solve common problems and follow deployment best practices to improve reliability.
 
+* 🌟 [**Future Improvements**](./Future-Improvements)<br>
+  Explore upcoming features and enhancements planned for RapidRollout.
+
+* 📋 [**Database Schema Diagram (Relational Design)**](./Database-Schema-Diagram)<br>
+  Understand the relational structure of the database powering RapidRollout.
+
 Let’s roll out faster together.
-
----
-
-## 🌟 Future Improvements
-
-- Improve the logging system.
-- Add pagination and search functionality to the project and user listings.
-- Implement cleanup scripts to ensure thorough and reliable deletion of projects from the system.
