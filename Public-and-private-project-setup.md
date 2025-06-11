@@ -103,8 +103,8 @@ RapidRollout requires a **webhook** to receive updates when your repository chan
 
 2. Click **Add webhook**.
 
-3. For **Payload URL**, enter the one provided by RapidRollout
-   (e.g., `https://rapidrollout.net/api/management/githubUpdate/`).
+3. For *Payload URL*, enter your own domain followed by the endpoint `/api/management/githubUpdate/`.
+<br>For example: `https://rapidrollout.net/api/management/githubUpdate/`
 
 4. Set **Content type** to `application/json`.
 
